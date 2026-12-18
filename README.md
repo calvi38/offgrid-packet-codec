@@ -18,4 +18,4 @@ python -m unittest -v
 | UTF-8 payload | 0–1024 |
 | CRC-32 of preceding bytes | 4 |
 
-This is a local software demo. It does not transmit radio signals or implement real hardware, encryption, authentication, or an operational communications system. Developed as an AI-assisted portfolio starter.
+This is a local software demo. It does not transmit radio signals or implement real hardware, encryption, authentication, or an operational communications system.
